@@ -2,7 +2,7 @@
  "dept": "mahrelief2026",
  "grs": 144,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 144,
   "to_read": 144,
@@ -107,10 +107,10 @@
    "from 2020": 0.0
   },
   "no signature section": {
-   "all": 2.1,
+   "all": 1.4,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 2.1
+   "from 2020": 1.4
   },
   "a section found without its heading": {
    "all": 11.1,
@@ -344,13 +344,13 @@
   },
   "no signature section": {
    "all": [
-    3,
+    2,
     144
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    3,
+    2,
     144
    ]
   },
@@ -531,6 +531,13 @@
    "issues": 12,
    "share": 6.9,
    "grs": 10
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 3,
+   "share": 2.1,
+   "grs": 3
   },
   "core:section_inferred": {
    "step": "role_check",
