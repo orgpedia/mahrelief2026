@@ -3,22 +3,22 @@
 <!-- issues -->
 ## Issues
 
-Over 161 files (written by `docflow export`).
+Over 163 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
 | text | `unipdf:no_converter` | warning | 5 | 3.1% | 7 |
-| text_check | `core:text_suspect` | info | 14 | 8.7% | 18 |
+| text_check | `core:text_suspect` | info | 14 | 8.6% | 18 |
 | text_check | `core:text_suspect` | warning | 4 | 2.5% | 6 |
-| table_check | `core:table_column_empty` | info | 18 | 11.2% | 105 |
-| table_check | `core:table_total` | warning | 13 | 8.1% | 27 |
+| table_check | `core:table_column_empty` | info | 19 | 11.7% | 111 |
+| table_check | `core:table_total` | warning | 13 | 8.0% | 27 |
 | table_check | `core:cell_spill` | warning | 5 | 3.1% | 8 |
 | table_check | `core:table_rows_missing` | warning | 5 | 3.1% | 6 |
-| role_check | `core:section_inferred` | info | 16 | 9.9% | 17 |
-| role_check | `core:role_missing` | warning | 11 | 6.8% | 13 |
+| role_check | `core:section_inferred` | info | 16 | 9.8% | 17 |
+| role_check | `core:role_missing` | warning | 11 | 6.7% | 13 |
 | role_check | `core:marker_sequence` | warning | 6 | 3.7% | 7 |
 | role_check | `core:running_header` | warning | 1 | 0.6% | 2 |
-| block_check | `core:block_unfinished` | info | 13 | 8.1% | 17 |
-| block_check | `core:table_review` | info | 12 | 7.5% | 15 |
-| main_text | `core:split_disagrees` | info | 3 | 1.9% | 3 |
+| block_check | `core:block_unfinished` | info | 13 | 8.0% | 17 |
+| block_check | `core:table_review` | info | 12 | 7.4% | 15 |
+| main_text | `core:split_disagrees` | info | 3 | 1.8% | 3 |
 <!-- /issues -->
